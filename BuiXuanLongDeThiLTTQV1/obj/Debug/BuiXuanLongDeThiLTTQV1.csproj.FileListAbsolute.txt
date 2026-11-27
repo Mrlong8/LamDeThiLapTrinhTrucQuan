@@ -1,0 +1,12 @@
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\bin\Debug\BuiXuanLongDeThiLTTQV1.exe.config
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\bin\Debug\BuiXuanLongDeThiLTTQV1.exe
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\bin\Debug\BuiXuanLongDeThiLTTQV1.pdb
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.csproj.AssemblyReference.cache
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.FormMain.resources
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.Form_NhanVien.resources
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.Properties.Resources.resources
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.csproj.GenerateResource.cache
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.csproj.CoreCompileInputs.cache
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.exe
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.pdb
+D:\LAmDeThi\BuiXuanLongDeThiLTTQV1\BuiXuanLongDeThiLTTQV1\obj\Debug\BuiXuanLongDeThiLTTQV1.csproj.ResolveComReference.cache
