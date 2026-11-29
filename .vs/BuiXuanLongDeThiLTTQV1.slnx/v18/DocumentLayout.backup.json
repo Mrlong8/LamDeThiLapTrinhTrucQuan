@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\form_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\form_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|d:\\lamdethi\\buixuanlongdethilttqv1\\buixuanlongdethilttqv1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\form_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\form_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\form_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\form_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\buixuanlongdethilttqv1\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A4A3E5-B640-49A9-A627-A60B802C5FD2}|BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1.csproj|solutionrelative:buixuanlongdethilttqv1\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -47,6 +51,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1\\Form1.cs",
+              "RelativeDocumentMoniker": "BuiXuanLongDeThiLTTQV1\\Form1.cs",
+              "ToolTip": "D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1\\Form1.cs",
+              "RelativeToolTip": "BuiXuanLongDeThiLTTQV1\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:38:02.071Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "DbConnection.cs",
               "DocumentMoniker": "D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1\\DbConnection.cs",
               "RelativeDocumentMoniker": "BuiXuanLongDeThiLTTQV1\\DbConnection.cs",
@@ -55,12 +73,11 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T15:13:48.402Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1\\Form1.cs",
               "RelativeDocumentMoniker": "BuiXuanLongDeThiLTTQV1\\Form1.cs",
@@ -68,6 +85,7 @@
               "RelativeToolTip": "BuiXuanLongDeThiLTTQV1\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T15:03:16.338Z",
+              "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
             },
             {
@@ -86,7 +104,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Form_NhanVien.cs [Design]",
               "DocumentMoniker": "D:\\LAmDeThi\\BuiXuanLongDeThiLTTQV1\\BuiXuanLongDeThiLTTQV1\\Form_NhanVien.cs",
               "RelativeDocumentMoniker": "BuiXuanLongDeThiLTTQV1\\Form_NhanVien.cs",
